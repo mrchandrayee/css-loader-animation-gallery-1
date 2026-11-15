@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080d18">
+  <title>CSS Loader Animation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <h1>CSS Loader Animation</h1>
+    <section class="loader-grid" aria-label="CSS loader animation gallery">
+      <article class="loader-card">
+        <div class="preview"><div class="loader double-ring"><i></i><i></i></div></div>
+        <div class="info"><h2>Double Ring</h2><pre><code>.double-ring {
+  border: 2px solid transparent;
+  border-top-color: #ff4d9d;
+  border-right-color: #22d3ee;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}</code></pre></div>
+      </article>
+      <article class="loader-card">
+        <div class="preview"><div class="loader ripple"><i></i><i></i></div></div>
+        <div class="info"><h2>Ripple</h2><pre><code>.ripple span {
+  border: 1px solid #1e3a5f;
+  animation: ripple 1.5s
+  cubic-bezier(0, .5, .5, 1)
+  infinite;
+}</code></pre></div>
+      </article>
+      <article class="loader-card">
+        <div class="preview"><div class="loader pulse-grid"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+        <div class="info"><h2>Pulse Grid</h2><pre><code>.pulse-grid {
+  animation: gridPulse .9s
+  infinite ease-in-out;
+}</code></pre></div>
+      </article>
+      <article class="loader-card">
+        <div class="preview"><div class="loader arc-spinner"></div></div>
+        <div class="info"><h2>Arc Spinner</h2><pre><code>.arc-spinner {
+  border: 2px solid #15243a;
+  border-top-color: #22c55e;
+  border-left-color: #22c55e;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}</code></pre></div>
+      </article>
+      <article class="loader-card">
+        <div class="preview"><div class="loader diamond-orbit"><i></i><i></i><i></i><i></i></div></div>
+        <div class="info"><h2>Diamond Orbit</h2><pre><code>.diamond-orbit {
+  animation: orbit 2s linear infinite;
+}</code></pre></div>
+      </article>
+      <article class="loader-card">
+        <div class="preview"><div class="loader rotating-square"></div></div>
+        <div class="info"><h2>Rotating Square</h2><pre><code>.rotating-square {
+  border: 1px solid #a855f7;
+  animation: rotateSquare 1.2s
+  infinite ease-in-out;
+}</code></pre></div>
+      </article>
+      <article class="loader-card">
+        <div class="preview"><div class="loader neon"></div></div>
+        <div class="info"><h2>Neon</h2><pre><code>.neon {
+  border: 2px solid #00f7ff;
+  box-shadow: 0 0 10px #00f7ff,
+              0 0 20px #00f7ff;
+  animation: pulse 1s infinite;
+}</code></pre></div>
+      </article>
+    </section>
+    <footer>PURE CSS LOADERS <span>•</span> NO LIBRARIES REQUIRED</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
